@@ -1,0 +1,20 @@
+# Локальные данные, прогнозы и веса
+/data/
+*.csv
+*.safetensors
+*.pt
+*.cbm
+catboost_info/
+
+# Окружение и временные файлы
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
